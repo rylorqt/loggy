@@ -9,6 +9,35 @@
   },
   "entries": [
     {
+      "id": "20261207-211608-5rrg",
+      "title": "Crippling Anquish",
+      "commanders": [
+        "Crippling Anquish"
+      ],
+      "guild": {
+        "id": "969A9F02-44FF-46C9-89E7-7346353CF05F",
+        "name": "Legends Never",
+        "tag": "DIE"
+      },
+      "dateStart": "2026-12-08T02:16:08.000Z",
+      "dateEnd": "2026-12-08T03:41:47.775Z",
+      "dateLabel": "12/7/2026, 9:16:08 PM - 12/7/2026, 10:41:47 PM",
+      "url": "https://rylorqt.github.io/loggy/?report=20261207-211608-5rrg",
+      "publishedBy": "rylorqt",
+      "summary": {
+        "borderlandsPct": 0,
+        "mapSlices": [
+          {
+            "name": "World vs World",
+            "value": 27,
+            "color": "#64748b"
+          }
+        ],
+        "avgSquadSize": 21,
+        "avgEnemySize": 39
+      }
+    },
+    {
       "id": "20261124-213222-5c3e",
       "title": "Strikey M",
       "commanders": [
